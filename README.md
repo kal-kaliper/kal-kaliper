@@ -9,3 +9,6 @@ innovation, strategic foresight, and applied AI.
 - **[minfolio](https://github.com/kal-kaliper/minfolio)** — A clean, minimalist
   WYSIWYG markdown editor and mind-mapping app for macOS, Android, and Meta
   Quest, built to work alongside LLMs.
+- **[minfolio-kindle](https://github.com/kal-kaliper/minfolio-kindle)** — A
+  simple, distraction-free markdown editor and word processor that turns a
+  jailbroken Kindle into a writing device. A sister app to minfolio.
